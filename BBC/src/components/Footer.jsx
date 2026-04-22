@@ -21,7 +21,7 @@ const Footer = () => {
     { id: 3, icon: "◎", label: "Instagram" },
     { id: 4, icon: "♪", label: "TikTok" },
     { id: 5, icon: "in", label: "LinkedIn" },
-    { id: 6, icon: "▶", label: "YouTube" },
+    { id: 6, icon: "▶", label: "ghhjg" },
   ]
 
   return (
